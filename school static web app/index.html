@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Valley Public School</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f6fbff;
+      color: #333;
+    }
+    header {
+      background-color: #1e7f5c;
+      color: #fff;
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: 1px;
+    }
+    nav a {
+      color: #eafff6;
+      margin-left: 25px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    nav a:hover {
+      color: #ffffff;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+    }
+    .hero-content {
+      background-color: rgba(0,0,0,0.55);
+      padding: 40px;
+      border-radius: 10px;
+    }
+    .hero h2 {
+      font-size: 44px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+    .hero button {
+      padding: 12px 26px;
+      font-size: 16px;
+      background-color: #1e7f5c;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .hero button:hover {
+      background-color: #166448;
+    }
+    .container {
+      padding: 70px 50px;
+    }
+    .container h3 {
+      text-align: center;
+      font-size: 34px;
+      margin-bottom: 40px;
+      color: #1e7f5c;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background-color: #ffffff;
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card h4 {
+      margin-bottom: 10px;
+      color: #1e7f5c;
+    }
+    .card p {
+      font-size: 14px;
+      color: #666;
+    }
+    .info {
+      background-color: #eafff6;
+      padding: 60px 50px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+    }
+    .info div h4 {
+      color: #1e7f5c;
+      margin-bottom: 10px;
+    }
+    footer {
+      background-color: #1e7f5c;
+      color: #eafff6;
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Green Valley School</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Academics</a>
+      <a href="#">Admissions</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Education for a Brighter Future</h2>
+      <p>Inspiring students to learn, grow, and succeed</p>
+      <button>Apply Now</button>
+    </div>
+  </section>
+
+  <section class="container">
+    <h3>Why Choose Our School?</h3>
+    <div class="features">
+      <div class="card">
+        <h4>Qualified Teachers</h4>
+        <p>Experienced and dedicated faculty for quality education.</p>
+      </div>
+      <div class="card">
+        <h4>Smart Classrooms</h4>
+        <p>Modern classrooms with digital learning tools.</p>
+      </div>
+      <div class="card">
+        <h4>Sports & Activities</h4>
+        <p>Encouraging physical fitness and extracurricular growth.</p>
+      </div>
+      <div class="card">
+        <h4>Safe Campus</h4>
+        <p>Secure and friendly environment for all students.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="info">
+    <div>
+      <h4>School Timings</h4>
+      <p>Monday – Friday<br>8:30 AM – 4:00 PM</p>
+    </div>
+    <div>
+      <h4>Admissions Open</h4>
+      <p>Enroll now for the upcoming academic year.</p>
+    </div>
+    <div>
+      <h4>Contact Us</h4>
+      <p>📞 +91 91234 56789<br>📍 Green Valley, India</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Green Valley Public School | Learning Today, Leading Tomorrow
+  </footer>
+
+</body>
+</html>
